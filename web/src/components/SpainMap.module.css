@@ -1,0 +1,33 @@
+.container {
+  position: relative;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.mainMap {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.canaryInset {
+  position: absolute;
+  bottom: 32px;
+  left: 8px;
+  width: 200px;
+  border: 1px solid #3a3d4a;
+  border-radius: 4px;
+  background: #0f1117;
+  padding: 4px 4px 0;
+}
+
+.insetLabel {
+  display: block;
+  font-size: 9px;
+  color: #666;
+  text-align: center;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: -4px;
+}

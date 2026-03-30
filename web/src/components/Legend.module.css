@@ -1,0 +1,57 @@
+.legend {
+  background: #1a1d27;
+  border: 1px solid #2a2d3a;
+  border-radius: 8px;
+  padding: 16px 20px;
+  width: 100%;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 12px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.siglas {
+  font-weight: 700;
+  min-width: 80px;
+  color: #e8eaf0;
+}
+
+.name {
+  color: #aaa;
+  flex: 1;
+  font-size: 12px;
+}
+
+.count {
+  color: #666;
+  font-size: 12px;
+  white-space: nowrap;
+}

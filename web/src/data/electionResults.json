@@ -1,0 +1,522 @@
+[
+  {
+    "provinceCode": "01",
+    "provinceName": "Araba / Álava",
+    "winningParty": "PODEMOS/AHAL DUGU-IU-EQUO",
+    "winningPartyName": "UNIDOS PODEMOS/ELKARREKIN AHAL DUGU",
+    "color": "#5D265D",
+    "votes": 51602,
+    "percentage": "30,87",
+    "totalVoters": 168863
+  },
+  {
+    "provinceCode": "02",
+    "provinceName": "Albacete",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 89564,
+    "percentage": "40,93",
+    "totalVoters": 221057
+  },
+  {
+    "provinceCode": "03",
+    "provinceName": "Alicante / Alacant",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 329000,
+    "percentage": "37,71",
+    "totalVoters": 879862
+  },
+  {
+    "provinceCode": "04",
+    "provinceName": "Almería",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 131377,
+    "percentage": "43,09",
+    "totalVoters": 307216
+  },
+  {
+    "provinceCode": "05",
+    "provinceName": "Ávila",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 50750,
+    "percentage": "51,59",
+    "totalVoters": 99558
+  },
+  {
+    "provinceCode": "06",
+    "provinceName": "Badajoz",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 149384,
+    "percentage": "39,62",
+    "totalVoters": 382107
+  },
+  {
+    "provinceCode": "07",
+    "provinceName": "Illes Balears",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 162863,
+    "percentage": "35,09",
+    "totalVoters": 468767
+  },
+  {
+    "provinceCode": "08",
+    "provinceName": "Barcelona",
+    "winningParty": "ECP",
+    "winningPartyName": "EN COMÚ PODEM-GUANYEM EL CANVI",
+    "color": "#5D265D",
+    "votes": 690477,
+    "percentage": "26,23",
+    "totalVoters": 2648368
+  },
+  {
+    "provinceCode": "09",
+    "provinceName": "Burgos",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 88384,
+    "percentage": "42,95",
+    "totalVoters": 208025
+  },
+  {
+    "provinceCode": "10",
+    "provinceName": "Cáceres",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 95145,
+    "percentage": "40,46",
+    "totalVoters": 238692
+  },
+  {
+    "provinceCode": "11",
+    "provinceName": "Cádiz",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 198386,
+    "percentage": "32,32",
+    "totalVoters": 620231
+  },
+  {
+    "provinceCode": "12",
+    "provinceName": "Castellón / Castelló",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 106566,
+    "percentage": "35,73",
+    "totalVoters": 301414
+  },
+  {
+    "provinceCode": "13",
+    "provinceName": "Ciudad Real",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 121730,
+    "percentage": "43,60",
+    "totalVoters": 282419
+  },
+  {
+    "provinceCode": "14",
+    "provinceName": "Córdoba",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 153421,
+    "percentage": "34,44",
+    "totalVoters": 450583
+  },
+  {
+    "provinceCode": "15",
+    "provinceName": "A Coruña",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 255390,
+    "percentage": "40,06",
+    "totalVoters": 645236
+  },
+  {
+    "provinceCode": "16",
+    "provinceName": "Cuenca",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 52951,
+    "percentage": "45,79",
+    "totalVoters": 116898
+  },
+  {
+    "provinceCode": "17",
+    "provinceName": "Girona",
+    "winningParty": "ERC-CATSÍ",
+    "winningPartyName": "ESQUERRA REPUBLICANA/CATALUNYA SÍ",
+    "color": "#F79F21",
+    "votes": 80492,
+    "percentage": "26,25",
+    "totalVoters": 309119
+  },
+  {
+    "provinceCode": "18",
+    "provinceName": "Granada",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 172072,
+    "percentage": "35,34",
+    "totalVoters": 491482
+  },
+  {
+    "provinceCode": "19",
+    "provinceName": "Guadalajara",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 51942,
+    "percentage": "39,62",
+    "totalVoters": 132447
+  },
+  {
+    "provinceCode": "20",
+    "provinceName": "Gipuzkoa",
+    "winningParty": "PODEMOS/AHAL DUGU-IU-EQUO",
+    "winningPartyName": "UNIDOS PODEMOS/ELKARREKIN AHAL DUGU",
+    "color": "#5D265D",
+    "votes": 103523,
+    "percentage": "28,54",
+    "totalVoters": 364696
+  },
+  {
+    "provinceCode": "21",
+    "provinceName": "Huelva",
+    "winningParty": "PSOE",
+    "winningPartyName": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+    "color": "#E20025",
+    "votes": 87992,
+    "percentage": "35,87",
+    "totalVoters": 248728
+  },
+  {
+    "provinceCode": "22",
+    "provinceName": "Huesca",
+    "winningParty": "PP-PAR",
+    "winningPartyName": "PARTIDO POPULAR EN COALICIÓN CON EL PARTIDO ARAGONÉS",
+    "color": "#0194D9",
+    "votes": 42351,
+    "percentage": "36,45",
+    "totalVoters": 117306
+  },
+  {
+    "provinceCode": "23",
+    "provinceName": "Jaén",
+    "winningParty": "PSOE",
+    "winningPartyName": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+    "color": "#E20025",
+    "votes": 138418,
+    "percentage": "37,42",
+    "totalVoters": 374181
+  },
+  {
+    "provinceCode": "24",
+    "provinceName": "León",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 111864,
+    "percentage": "40,19",
+    "totalVoters": 281533
+  },
+  {
+    "provinceCode": "25",
+    "provinceName": "Lleida",
+    "winningParty": "ERC-CATSÍ",
+    "winningPartyName": "ESQUERRA REPUBLICANA/CATALUNYA SÍ",
+    "color": "#F79F21",
+    "votes": 45303,
+    "percentage": "25,15",
+    "totalVoters": 181914
+  },
+  {
+    "provinceCode": "26",
+    "provinceName": "La Rioja",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 73371,
+    "percentage": "42,63",
+    "totalVoters": 173999
+  },
+  {
+    "provinceCode": "27",
+    "provinceName": "Lugo",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 90698,
+    "percentage": "47,46",
+    "totalVoters": 194379
+  },
+  {
+    "provinceCode": "28",
+    "provinceName": "Madrid",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 1315847,
+    "percentage": "38,27",
+    "totalVoters": 3462270
+  },
+  {
+    "provinceCode": "29",
+    "provinceName": "Málaga",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 255278,
+    "percentage": "34,42",
+    "totalVoters": 748978
+  },
+  {
+    "provinceCode": "30",
+    "provinceName": "Murcia",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 332437,
+    "percentage": "46,74",
+    "totalVoters": 717142
+  },
+  {
+    "provinceCode": "31",
+    "provinceName": "Navarra",
+    "winningParty": "UPN-PP",
+    "winningPartyName": "UNIÓN DEL PUEBLO NAVARRO EN COALICIÓN CON EL PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 106434,
+    "percentage": "31,88",
+    "totalVoters": 337191
+  },
+  {
+    "provinceCode": "32",
+    "provinceName": "Ourense",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 91007,
+    "percentage": "49,63",
+    "totalVoters": 185758
+  },
+  {
+    "provinceCode": "33",
+    "provinceName": "Asturias",
+    "winningParty": "PP-FORO",
+    "winningPartyName": "PARTIDO POPULAR-FORO",
+    "color": "#0194D9",
+    "votes": 207811,
+    "percentage": "35,28",
+    "totalVoters": 594729
+  },
+  {
+    "provinceCode": "34",
+    "provinceName": "Palencia",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 45796,
+    "percentage": "45,72",
+    "totalVoters": 101378
+  },
+  {
+    "provinceCode": "35",
+    "provinceName": "Las Palmas",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 170048,
+    "percentage": "33,92",
+    "totalVoters": 507818
+  },
+  {
+    "provinceCode": "36",
+    "provinceName": "Pontevedra",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 206732,
+    "percentage": "38,30",
+    "totalVoters": 546848
+  },
+  {
+    "provinceCode": "37",
+    "provinceName": "Salamanca",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 97040,
+    "percentage": "48,31",
+    "totalVoters": 202986
+  },
+  {
+    "provinceCode": "38",
+    "provinceName": "Santa Cruz de Tenerife",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 162747,
+    "percentage": "34,23",
+    "totalVoters": 480670
+  },
+  {
+    "provinceCode": "39",
+    "provinceName": "Cantabria",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 139486,
+    "percentage": "41,56",
+    "totalVoters": 339383
+  },
+  {
+    "provinceCode": "40",
+    "provinceName": "Segovia",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 40095,
+    "percentage": "45,46",
+    "totalVoters": 89328
+  },
+  {
+    "provinceCode": "41",
+    "provinceName": "Sevilla",
+    "winningParty": "PSOE",
+    "winningPartyName": "PARTIDO SOCIALISTA OBRERO ESPAÑOL",
+    "color": "#E20025",
+    "votes": 348001,
+    "percentage": "33,70",
+    "totalVoters": 1044244
+  },
+  {
+    "provinceCode": "42",
+    "provinceName": "Soria",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 22145,
+    "percentage": "44,94",
+    "totalVoters": 49993
+  },
+  {
+    "provinceCode": "43",
+    "provinceName": "Tarragona",
+    "winningParty": "ECP",
+    "winningPartyName": "EN COMÚ PODEM-GUANYEM EL CANVI",
+    "color": "#5D265D",
+    "votes": 75021,
+    "percentage": "21,84",
+    "totalVoters": 346668
+  },
+  {
+    "provinceCode": "44",
+    "provinceName": "Teruel",
+    "winningParty": "PP-PAR",
+    "winningPartyName": "PARTIDO POPULAR EN COALICIÓN CON EL PARTIDO ARAGONÉS",
+    "color": "#0194D9",
+    "votes": 30837,
+    "percentage": "41,34",
+    "totalVoters": 75605
+  },
+  {
+    "provinceCode": "45",
+    "provinceName": "Toledo",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 158931,
+    "percentage": "43,47",
+    "totalVoters": 370936
+  },
+  {
+    "provinceCode": "46",
+    "provinceName": "Valencia / València",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 481832,
+    "percentage": "34,06",
+    "totalVoters": 1426764
+  },
+  {
+    "provinceCode": "47",
+    "provinceName": "Valladolid",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 131580,
+    "percentage": "41,88",
+    "totalVoters": 317723
+  },
+  {
+    "provinceCode": "48",
+    "provinceName": "Bizkaia",
+    "winningParty": "PODEMOS/AHAL DUGU-IU-EQUO",
+    "winningPartyName": "UNIDOS PODEMOS/ELKARREKIN AHAL DUGU",
+    "color": "#5D265D",
+    "votes": 178605,
+    "percentage": "28,86",
+    "totalVoters": 623139
+  },
+  {
+    "provinceCode": "49",
+    "provinceName": "Zamora",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 52110,
+    "percentage": "48,30",
+    "totalVoters": 109327
+  },
+  {
+    "provinceCode": "50",
+    "provinceName": "Zaragoza",
+    "winningParty": "PP-PAR",
+    "winningPartyName": "PARTIDO POPULAR EN COALICIÓN CON EL PARTIDO ARAGONÉS",
+    "color": "#0194D9",
+    "votes": 178555,
+    "percentage": "34,96",
+    "totalVoters": 514663
+  },
+  {
+    "provinceCode": "51",
+    "provinceName": "Ceuta",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 15956,
+    "percentage": "51,91",
+    "totalVoters": 31089
+  },
+  {
+    "provinceCode": "52",
+    "provinceName": "Melilla",
+    "winningParty": "PP",
+    "winningPartyName": "PARTIDO POPULAR",
+    "color": "#0194D9",
+    "votes": 13478,
+    "percentage": "49,90",
+    "totalVoters": 27373
+  }
+]
